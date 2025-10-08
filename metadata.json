@@ -1,0 +1,5 @@
+{
+  "name": "AI Book Writer Studio",
+  "description": "An advanced AI-powered tool for writing, translating, and downloading books using simple commands. It features a beautiful, user-friendly interface and supports multiple languages, starting with Arabic.",
+  "requestFramePermissions": []
+}
